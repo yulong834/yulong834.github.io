@@ -65,7 +65,7 @@ var searchFunc = function (path, search_id, content_id) {
                             if (end > content.length) {
                                 end = content.length;
                             }
-                            var match_content = content.substr(start, end);
+                            var match_content = content.substring(start, end);
                             // highlight all keywords
                             keywords.forEach(function (keyword) {
                                 var regS = new RegExp(keyword, "gi");
